@@ -1,0 +1,7 @@
+python-docx==0.8.11
+pdfplumber>=0.10.0
+python-pptx>=0.6.21
+psycopg2-binary>=2.9.9
+google-generativeai>=0.3.0
+python-dotenv>=1.0.1
+google-genai
